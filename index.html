@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Practical learning for students and early-career professionals at Aditi Learning Studio.">
+
+    <meta name="theme-color" content="#F6F4ED">
+
+    <title>Aditi Learning Studio | Learn with Purpose</title>
+
+    <!-- Minified Stylesheet -->
+    <link rel="stylesheet" href="css/styles.min.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         HEADER & NAVIGATION
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="container site-header__inner">
+
+            <!-- Brand -->
+            <a href="#home" class="site-header__brand" aria-label="Aditi Learning Studio home">
+
+                <img src="assets/logo.svg" alt="" class="site-header__logo" width="44" height="44">
+
+                <span class="site-header__brand-copy">
+
+                    <span class="site-header__brand-name">
+                        Aditi Learning
+                    </span>
+
+                    <span class="site-header__brand-subtitle">
+                        STUDIO
+                    </span>
+
+                </span>
+
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="site-header__menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="site-navigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- Main Navigation -->
+            <nav class="site-header__nav" id="site-navigation" aria-label="Main navigation">
+
+                <a href="#programs" class="site-header__nav-link">
+                    Programs
+                </a>
+
+                <a href="#register" class="site-header__nav-link">
+                    Register
+                </a>
+
+                <a href="#programs" class="button site-header__nav-cta">
+                    Explore programs
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main id="main-content">
+
+
+        <!-- =================================
+             HERO SECTION
+        ================================== -->
+
+        <section class="hero" id="home" aria-labelledby="hero-title">
+
+            <div class="container hero__inner">
+
+                <div class="hero__content">
+
+                    <p class="hero__eyebrow">
+                        LEARN WITH PURPOSE
+                    </p>
+
+                    <h1 class="hero__title" id="hero-title">
+                        Build skills.<br>
+                        Open new doors.
+                    </h1>
+
+                    <p class="hero__description">
+                        Practical learning for students
+                        and early-career professionals.
+                    </p>
+
+                    <a href="#register" class="button hero__cta">
+                        Register your interest
+                    </a>
+
+                </div>
+
+
+                <!-- Hero Illustration -->
+                <img src="assets/learning.webp"
+                    alt="Illustration of a learning dashboard with progress chart and completion checkmark"
+                    class="hero__image" width="560" height="350" fetchpriority="high">
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             PROGRAMS SECTION
+        ================================== -->
+
+        <section class="programs section" id="programs" aria-labelledby="programs-title">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 class="section-heading__title" id="programs-title">
+                        Explore our programs
+                    </h2>
+
+                    <p class="section-heading__description">
+                        Choose a practical learning pathway.
+                    </p>
+
+                </div>
+
+
+                <div class="programs__grid">
+
+
+                    <!-- Program 01 -->
+                    <article class="program-card">
+
+                        <p class="program-card__number">
+                            01
+                        </p>
+
+                        <h3 class="program-card__title">
+                            Digital foundations
+                        </h3>
+
+                        <p class="program-card__text">
+                            Build confidence with everyday tools.
+                        </p>
+
+                        <p class="program-card__text">
+                            Learn practical computer and online skills.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Program 02 -->
+                    <article class="program-card">
+
+                        <p class="program-card__number">
+                            02
+                        </p>
+
+                        <h3 class="program-card__title">
+                            Career communication
+                        </h3>
+
+                        <p class="program-card__text">
+                            Communicate clearly at work.
+                        </p>
+
+                        <p class="program-card__text">
+                            Practise email, interviews and presentations.
+                        </p>
+
+                    </article>
+
+
+                    <!-- Program 03 -->
+                    <article class="program-card">
+
+                        <p class="program-card__number">
+                            03
+                        </p>
+
+                        <h3 class="program-card__title">
+                            Spreadsheet essentials
+                        </h3>
+
+                        <p class="program-card__text">
+                            Turn information into insight.
+                        </p>
+
+                        <p class="program-card__text">
+                            Learn formulas, tables and simple charts.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             REGISTRATION SECTION
+        ================================== -->
+
+        <section class="registration section" id="register" aria-labelledby="registration-title">
+
+            <div class="container registration__inner">
+
+
+                <!-- Registration Introduction -->
+                <div class="registration__intro">
+
+                    <h2 class="section-heading__title" id="registration-title">
+                        Register your interest
+                    </h2>
+
+                    <p class="section-heading__description">
+                        Tell us which pathway interests you.
+                    </p>
+
+                    <p class="registration__supporting-copy">
+                        Choose a program and submit the form.
+                        Your confirmation appears on this page.
+                    </p>
+
+                </div>
+
+
+                <!-- Registration Form -->
+                <form class="registration-form" id="registration-form" novalidate aria-labelledby="registration-title">
+
+
+                    <!-- Full Name -->
+                    <div class="form-field">
+
+                        <label for="full-name" class="form-field__label">
+                            Full name
+                        </label>
+
+                        <input type="text" id="full-name" name="fullName" class="form-field__input"
+                            placeholder="Enter your name" minlength="2" maxlength="80" autocomplete="name" required
+                            aria-describedby="full-name-error">
+
+                        <p class="form-field__error" id="full-name-error"></p>
+
+                    </div>
+
+
+                    <!-- Email Address -->
+                    <div class="form-field">
+
+                        <label for="email" class="form-field__label">
+                            Email address
+                        </label>
+
+                        <input type="email" id="email" name="email" class="form-field__input"
+                            placeholder="you@example.com" autocomplete="email" required aria-describedby="email-error">
+
+                        <p class="form-field__error" id="email-error"></p>
+
+                    </div>
+
+
+                    <!-- Program Selection -->
+                    <div class="form-field">
+
+                        <label for="program" class="form-field__label">
+                            Program
+                        </label>
+
+                        <select id="program" name="program" class="form-field__input" required
+                            aria-describedby="program-error">
+
+                            <option value="">
+                                Select a program
+                            </option>
+
+                            <option value="Digital foundations">
+                                Digital foundations
+                            </option>
+
+                            <option value="Career communication">
+                                Career communication
+                            </option>
+
+                            <option value="Spreadsheet essentials">
+                                Spreadsheet essentials
+                            </option>
+
+                        </select>
+
+                        <p class="form-field__error" id="program-error"></p>
+
+                    </div>
+
+
+                    <!-- Consent -->
+                    <div class="form-consent">
+
+                        <input type="checkbox" id="consent" name="consent" class="form-consent__checkbox" required
+                            aria-describedby="consent-error">
+
+                        <label for="consent" class="form-consent__label">
+                            I understand this is a local preview.
+                        </label>
+
+                    </div>
+
+                    <p class="form-field__error" id="consent-error"></p>
+
+
+                    <!-- Submit -->
+                    <button type="submit" class="button registration-form__submit">
+                        Submit registration
+                    </button>
+
+
+                    <!-- Privacy Note -->
+                    <p class="registration-form__note">
+                        No information is transmitted.
+                    </p>
+
+
+                    <!-- Accessible Confirmation -->
+                    <p class="registration-form__status" id="registration-status" role="status" aria-live="polite"
+                        tabindex="-1"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container site-footer__inner">
+
+            <p class="site-footer__brand">
+                Aditi Learning Studio
+            </p>
+
+            <p class="site-footer__copyright">
+                Learn with purpose. | © 2026
+            </p>
+
+        </div>
+
+    </footer>
+    <!-- Minified JavaScript -->
+    <script src="js/app.min.js" defer></script>
+</body>
+
+</html>
