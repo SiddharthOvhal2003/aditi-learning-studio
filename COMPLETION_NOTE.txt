@@ -1,0 +1,31 @@
+# Aditi Learning Studio – Project Completion Note
+
+**Project:** Responsive Learning Studio Landing Page  
+**Completion Date:** 6 December 2026
+
+## Project Links
+
+- **Live Website:** https://aditi-learning-studio.netlify.app/
+- **GitHub Repository:** https://github.com/SiddharthOvhal2003/aditi-learning-studio
+
+## Work Completed
+
+- Built a responsive landing page using HTML, CSS, and JavaScript.
+- Implemented desktop, tablet, and mobile layouts.
+- Added mobile navigation with keyboard support.
+- Implemented registration form validation.
+- Added local registration confirmation.
+- Included the supplied logo and learning illustration.
+- Generated and configured minified CSS and JavaScript files.
+- Published the website using Netlify.
+- Verified the deployed homepage, navigation, assets, and registration confirmation.
+
+## Technical Limitations
+
+- The registration form is a frontend preview only.
+- No backend, database, or registration storage is connected.
+- No registration information is transmitted.
+
+## Testing
+
+Please refer to `TESTING.md` for the testing details and results.
